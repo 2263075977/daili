@@ -6,7 +6,6 @@ DOMAIN-SUFFIX,crvesoft.top
 DOMAIN-SUFFIX,tencentsb.me
 DOMAIN-SUFFIX,arc.net
 DOMAIN-SUFFIX,mjjurl.com
-DOMAIN-SUFFIX,api.iturrit.com
 DOMAIN-SUFFIX,xn--4gq62f52gdss.top
 DOMAIN-SUFFIX,250222.xyz
 DOMAIN-SUFFIX,javday.app
