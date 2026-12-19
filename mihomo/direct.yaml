@@ -93,6 +93,8 @@ payload:
   - '+.zhenlang.cc'
   # 影视大全
   - '+.iysdq.tv'
+  # 雨初影视（yuchu.tv，CF 前置；2026-12-17 实测直连可达，根路径 404 属正常）
+  - '+.yuchu.tv'
   # 新韩剧网
   - '+.9hanju.com'
   - '+.hanju7.com'
