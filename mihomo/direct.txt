@@ -57,6 +57,7 @@ DOMAIN-SUFFIX,03yy.live
 DOMAIN-SUFFIX,kxyytv.com
 DOMAIN-SUFFIX,zhenlang.cc
 DOMAIN-SUFFIX,iysdq.tv
+DOMAIN-SUFFIX,yuchu.tv
 DOMAIN-SUFFIX,9hanju.com
 DOMAIN-SUFFIX,hanju7.com
 DOMAIN-SUFFIX,xcyycn.com
